@@ -1138,7 +1138,13 @@ body.theme-dark.is-translucent .workspace {
     --am-text: hsl(var(--am-hue) calc(20% * var(--am-k)) 10%);
     --am-inline-code: hsl(var(--am-hue) calc(30% * var(--am-k)) 25% / 0.07);
     --am-rim: inset 0 1px 0 rgb(255 255 255 / 0.6);
-    --table-header-background: hsl(var(--am-hue) calc(30% * var(--am-k)) 25% / 0.05);
+    --am-table-surface: hsl(var(--am-hue) calc(25% * var(--am-k)) 99% / 0.16);
+    --am-table-header-bg: hsl(var(--am-hue) calc(25% * var(--am-k)) 100% / 0.26);
+    --am-table-row-alt: hsl(var(--am-hue) calc(25% * var(--am-k)) 15% / 0.045);
+    --table-header-background: var(--am-table-header-bg);
+    --table-border-color: hsl(var(--am-hue) calc(25% * var(--am-k)) 15% / 0.14);
+    --table-header-border-color: hsl(var(--am-hue) calc(25% * var(--am-k)) 15% / 0.24);
+    --table-header-color: var(--am-text-strong);
     --titlebar-border-color: transparent;
     --metadata-background: transparent;
     --metadata-border-width: 0px;
@@ -1813,6 +1819,23 @@ a.tag {
 }
 .markdown-source-view.mod-cm6 .cm-table-widget tbody tr:last-child > td:last-child {
   border-end-end-radius: calc(var(--radius-m) - 1px);
+}
+/* Desktop light translucent glass: match callout/code specular rim and crisp ink dividers */
+@media (prefers-reduced-transparency: no-preference) {
+  body.theme-light.is-translucent:not(.is-fullscreen) .markdown-rendered table,
+  body.theme-light.is-translucent:not(.is-fullscreen) .cm-table-widget table,
+  body.theme-light.is-translucent:not(.is-fullscreen) .block-language-base .bases-view[data-view-type="table"],
+  body.theme-light.is-translucent:not(.is-fullscreen) .bases-embed .bases-view[data-view-type="table"] {
+    border-color: rgb(255 255 255 / 0.48);
+    box-shadow: var(--am-rim);
+  }
+  body.theme-light.is-translucent:not(.is-fullscreen) .markdown-rendered th,
+  body.theme-light.is-translucent:not(.is-fullscreen) .markdown-rendered td {
+    border-bottom-color: var(--table-border-color);
+  }
+  body.theme-light.is-translucent:not(.is-fullscreen) .markdown-rendered thead tr > th {
+    border-bottom-color: var(--table-header-border-color);
+  }
 }
 
 /* Hub notes (cssclasses: hub): full width, roomy rows */
