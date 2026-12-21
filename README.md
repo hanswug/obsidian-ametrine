@@ -6,7 +6,7 @@ A personal fork of [Ametrine](https://github.com/abhaymettu/obsidian-ametrine) b
 
 A smoked-glass theme for Obsidian. On macOS your desktop shows through the whole window, scrolling stays smooth, and the glass takes any tint you pick.
 
-![Ametrine on macOS: a note beside a Canvas board, with the desktop showing through](screenshot.png)
+![g-ametrine in dark mode: Markdown table and embedded Obsidian Base](screenshot.png)
 
 ## What's different in this fork
 
@@ -28,25 +28,17 @@ A smoked-glass theme for Obsidian. On macOS your desktop shows through the whole
 
 ## Preview
 
-### Dark glass
+### Light mode (Markdown table and embedded Base)
 
-![Math, a table, callouts and alternate checkboxes in dark glass](docs/preview/01-dark-glass.png)
+![g-ametrine in light mode: Markdown table and embedded Obsidian Base](docs/preview/light-markdown-bases.png)
 
-### Light glass
+### Grouped Bases (dark)
 
-![Light mode with a note beside a Bases card view](docs/preview/02-light-glass.png)
+![g-ametrine grouped Obsidian Base table in dark mode](docs/preview/dark-bases-grouped.png)
 
-### Presets and Style Settings
+### Grouped Bases (light)
 
-![Style Settings panel alongside Emerald Dusk, Crimson Ember, and Glacier Frost light across four glass transparency levels](docs/preview/03-tints-style-settings.png)
-
-### Graph and cards
-
-![Graph view with colour groups beside a Dataview table shown as cards](docs/preview/04-canvas-graph-cards.png)
-
-### Command palette
-
-![Command palette in Ametrine](docs/06-palette-dark.png)
+![g-ametrine grouped Obsidian Base table in light mode](docs/preview/light-bases-grouped.png)
 
 ## Install
 
