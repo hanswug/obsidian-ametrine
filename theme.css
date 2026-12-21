@@ -706,10 +706,10 @@ body {
   --am-hairline: hsl(var(--am-hue) calc(25% * var(--am-k)) 20% / 0.1);
   --am-hairline-strong: hsl(var(--am-hue) calc(25% * var(--am-k)) 20% / 0.17);
   --am-hairline-accent: hsl(var(--am-hue) calc(50% * var(--am-k)) 50% / 0.45);
-  --am-table-surface: hsl(var(--am-hue) calc(30% * var(--am-k)) 99.5% / 0.55);
-  --am-table-header-bg: hsl(var(--am-hue) calc(25% * var(--am-k)) 20% / 0.042);
+  --am-table-surface: transparent;
+  --am-table-header-bg: hsl(var(--am-hue) calc(25% * var(--am-k)) 20% / 0.048);
   --am-table-header-sticky: var(--am-raised);
-  --am-table-row-alt: hsl(var(--am-hue) calc(25% * var(--am-k)) 20% / 0.02);
+  --am-table-row-alt: hsl(var(--am-hue) calc(25% * var(--am-k)) 20% / 0.024);
   --am-scroll-thumb: hsl(var(--am-hue) calc(20% * var(--am-k)) 20% / 0.16);
   --am-scroll-thumb-active: hsl(var(--am-hue) calc(20% * var(--am-k)) 20% / 0.3);
 
