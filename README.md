@@ -1,8 +1,19 @@
-# Ametrine
+# g-ametrine
+
+A personal fork of [Ametrine](https://github.com/abhaymettu/obsidian-ametrine) by [Abhay Mettu](https://abhaymettu.com) with polished Markdown and Obsidian Bases table styling.
+
+> **Credit:** All core design, glass architecture, presets, and theme craftsmanship belong to [Abhay Mettu](https://abhaymettu.com) and upstream [abhaymettu/obsidian-ametrine](https://github.com/abhaymettu/obsidian-ametrine). This fork exists to refine Markdown and Bases tables while coexisting side by side with the community theme.
 
 A smoked-glass theme for Obsidian. On macOS your desktop shows through the whole window, scrolling stays smooth, and the glass takes any tint you pick.
 
 ![Ametrine on macOS: a note beside a Canvas board, with the desktop showing through](screenshot.png)
+
+## What's different in this fork
+
+- **Coexists with community Ametrine:** Named `g-ametrine` in `manifest.json` so you can keep the upstream community theme installed and switch freely, while keeping the `ametrine` Style Settings ID so your presets and sliders carry over automatically.
+- **Unified Markdown tables (Reading View + Live Preview):** Consistent `1px` hairline framing, `--radius-m` corners (corner-cell rounding in Live Preview so selection rings never clip), matched `8px 12px` cell padding, `1.45` line-height, stronger header hierarchy and divider contrast, subtle even-row striping, and no accidental hover flash on non-interactive headers.
+- **Desktop Light translucent glass polish:** Specular white edge (`--am-rim`) and lifted frosted surface on macOS Light translucent windows so tables stay crisp over dark system vibrancy without changing iPad/mobile.
+- **Obsidian Bases table polish:** Clears Obsidian's opaque `.bases-tbody` slab in translucent mode, keeps sticky `.bases-thead` legible over scrolling rows without using `backdrop-filter`, fixes `--bases-embed-radius`, removes vertical spreadsheet lines (`0px`), raises rows to `34px`, aligns `12px` padding across headers/cells/inputs, highlights active sort chevrons, and refines grouped headings, summary cells, and active/disabled cell states.
 
 ## Features
 
@@ -39,10 +50,15 @@ A smoked-glass theme for Obsidian. On macOS your desktop shows through the whole
 
 ## Install
 
-1. Open **Settings -> Appearance -> Themes -> Manage**, search for **Ametrine**, and click **Install and use**.
-2. On macOS, turn on **Translucent window** in the same Appearance tab.
-
-Manual install: download `manifest.json` and `theme.css` from the [latest release](https://github.com/abhaymettu/obsidian-ametrine/releases/latest) into `<vault>/.obsidian/themes/Ametrine/`.
+1. Clone this fork and run the installer against your vault:
+   ```bash
+   git clone https://github.com/hanswug/obsidian-ametrine.git
+   cd obsidian-ametrine
+   ./install.sh --vault "/path/to/your/vault" --activate
+   ```
+   Or copy `manifest.json` and `theme.css` manually into `<vault>/.obsidian/themes/g-ametrine/`.
+2. Select **g-ametrine** under **Settings -> Appearance -> Themes** (you can keep community **Ametrine** installed alongside it).
+3. On macOS, turn on **Translucent window** in the same Appearance tab.
 
 ## Customize
 
@@ -68,6 +84,8 @@ cssclasses:
 ---
 ```
 
-## License
+## Credits & License
+
+Originally created by [Abhay Mettu](https://abhaymettu.com) ([abhaymettu/obsidian-ametrine](https://github.com/abhaymettu/obsidian-ametrine)).
 
 MIT.
